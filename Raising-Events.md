@@ -49,7 +49,7 @@ public override int SaveChanges()
 }
 ```
 
-# using event bus
+# Using event bus
 ```C#
     public abstract class DomainEventBus
     {
