@@ -1,7 +1,7 @@
 # Entity
 ```C#
-public abstract class Entity {
-
+public abstract class Entity 
+{
     public virtual int Id { get; protected set; }
     public virtual int Version { get; protected set; }
 
