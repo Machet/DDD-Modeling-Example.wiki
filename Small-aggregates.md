@@ -1,0 +1,1 @@
+[Small aggregates design](http://practical-ddd.blogspot.com/)
