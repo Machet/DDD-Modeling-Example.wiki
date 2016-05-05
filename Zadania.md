@@ -11,4 +11,6 @@ Wymagane rozszerzenie klas
 
 ### **Zadanie 2.**
 Gdy limit na promocji zostanie osiągnięty, edytor powinien zostać powiadomiony mailem i smsem o tym fakcie.
+
+
 `INotificationQueue`pozwala na kolejkowanie powiadomień
