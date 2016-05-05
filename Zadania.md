@@ -5,7 +5,6 @@ Wymagane rozszerzenie klas
 * Promotion
 * PromotionDraft
 * PromotionController
-* ApplyPromotionWhenMovieWatched
 
 
 
