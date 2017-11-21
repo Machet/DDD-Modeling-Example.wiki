@@ -85,6 +85,17 @@ public abstract class ValueObject<T> where T : ValueObject<T>
 // Usage
 public class Address : ValueObject<Address>
 {
-    ...
+    public string City { get; private set; }
+    public string PostalCode { get; private set; }
+    public string Street { get; private set; }
+    public string Number { get; private set; }
+
+    protected override IEnumerable<object> GetEqualityComponents()
+    {
+        yield return City;
+        yield return PostalCode;
+        yield return Street;
+        yield return Number;
+    }
 }
 ```
